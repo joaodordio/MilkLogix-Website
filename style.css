@@ -11,3 +11,7 @@ a.link.button {
 	border-radius: 24px;
 	font-weight: 500;
 }
+
+html, body {
+	font-family: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
