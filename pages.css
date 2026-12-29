@@ -1,0 +1,88 @@
+/* Styles for the text pages (privacy, support). No external requests. */
+:root {
+	color-scheme: light dark;
+	--bg: #ffffff;
+	--text: #111827;
+	--muted: #4b5563;
+	--line: #e5e7eb;
+	--brand: #0369a1;
+	--panel: #f0f9ff;
+	--todo-bg: #fef08a;
+	--todo-text: #111827;
+	--draft-bg: #fffbeb;
+	--draft-line: #d97706;
+}
+@media (prefers-color-scheme: dark) {
+	:root {
+		--bg: #030712;
+		--text: #f3f4f6;
+		--muted: #d1d5db;
+		--line: #1f2937;
+		--brand: #7dd3fc;
+		--panel: #0c1a2b;
+		--draft-bg: #2a1f05;
+		--draft-line: #f59e0b;
+	}
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font-family: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+	font-size: 17px;
+	line-height: 1.6;
+}
+a { color: var(--brand); }
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+header.site { border-bottom: 1px solid var(--line); }
+header.site .wrap, footer.site .wrap {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem 1.25rem;
+	padding-top: 1rem;
+	padding-bottom: 1rem;
+}
+.brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	font-weight: 600;
+	color: var(--text);
+	text-decoration: none;
+}
+.brand img { width: 1.5rem; height: 1.5rem; }
+nav.site { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+main { padding: 2.5rem 0 3.5rem; }
+h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 0.5rem; }
+h2 { font-size: 1.35rem; line-height: 1.3; margin: 2.5rem 0 0.5rem; }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 0.25rem; }
+p, ul { margin: 0.75rem 0; }
+ul { padding-left: 1.25rem; }
+li { margin: 0.35rem 0; }
+.meta { color: var(--muted); }
+.panel {
+	background: var(--panel);
+	border-radius: 1rem;
+	padding: 1rem 1.25rem;
+	margin: 1.5rem 0;
+}
+.panel h2 { margin-top: 0; font-size: 1.1rem; }
+.draft {
+	background: var(--draft-bg);
+	border: 2px dashed var(--draft-line);
+	border-radius: 1rem;
+	padding: 0.75rem 1.25rem;
+	margin: 0 0 2rem;
+}
+mark.todo {
+	background: var(--todo-bg);
+	color: var(--todo-text);
+	padding: 0 0.3em;
+	border-radius: 0.25em;
+	font-weight: 600;
+}
+footer.site { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
